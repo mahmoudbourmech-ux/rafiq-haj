@@ -4,7 +4,7 @@ window.RAFIQ_FIQH = {
     [
       "الإحرام",
       [
-        "muwatta",
+        "dakhiraIhram",
         "officialhaj",
         "officialomra"
       ],
@@ -43,6 +43,7 @@ window.RAFIQ_FIQH = {
     [
       "الإحرام",
       [
+        "risala",
         "officialhaj"
       ],
       [
@@ -61,7 +62,7 @@ window.RAFIQ_FIQH = {
     [
       "الطواف والسعي",
       [
-        "muwatta",
+        "tawaf",
         "officialomra"
       ],
       [
@@ -99,7 +100,7 @@ window.RAFIQ_FIQH = {
     [
       "الطواف والسعي",
       [
-        "muwatta",
+        "tawaf",
         "officialomra"
       ],
       [
@@ -119,7 +120,7 @@ window.RAFIQ_FIQH = {
       "الطواف والسعي",
       [
         "officialhaj",
-        "muwatta"
+        "tawaf"
       ],
       [
         "هل يسقط طواف القدوم عن الحائض؟",
@@ -138,7 +139,7 @@ window.RAFIQ_FIQH = {
       "العمرة والتمتع",
       [
         "officialomra",
-        "muwatta"
+        "tawaf"
       ],
       [
         "ماذا تفعل المعتمرة إذا حاضت قبل طواف العمرة؟",
@@ -175,8 +176,10 @@ window.RAFIQ_FIQH = {
     [
       "عرفة ومنى",
       [
-        "muwatta",
-        "officialhaj"
+        "arafat",
+        "officialhaj",
+        "dakhiraMuz",
+        "dakhiraJam"
       ],
       [
         "هل الحيض يمنع الوقوف بعرفة أو النزول بمزدلفة أو الرمي؟",
@@ -291,7 +294,7 @@ window.RAFIQ_FIQH = {
       "الطهر والنفاس",
       [
         "nifas",
-        "muwatta"
+        "dakhiraIhram"
       ],
       [
         "ما أحكام النفساء في الحج والعمرة؟",
@@ -309,7 +312,7 @@ window.RAFIQ_FIQH = {
     [
       "الطهر والنفاس",
       [
-        "muwatta",
+        "quranwomen",
         "purity",
         "officialhaj"
       ],
@@ -329,6 +332,7 @@ window.RAFIQ_FIQH = {
     [
       "التقصير والتيسير",
       [
+        "risala",
         "officialhaj",
         "officialomra"
       ],
@@ -368,7 +372,8 @@ window.RAFIQ_FIQH = {
     [
       "الطهر والنفاس",
       [
-        "quranwomen"
+        "quranwomen",
+        "hattab"
       ],
       [
         "هل تقرأ الحائض القرآن على المذهب المالكي؟",
@@ -662,6 +667,8 @@ window.RAFIQ_FIQH = {
     [
       "عرفة ومزدلفة ومنى",
       [
+        "risala",
+        "dakhiraMuz",
         "officialhaj"
       ],
       [
@@ -680,8 +687,9 @@ window.RAFIQ_FIQH = {
     [
       "عرفة ومزدلفة ومنى",
       [
-        "officialhaj",
-        "risala"
+        "risala",
+        "dakhiraJam",
+        "dakhiraMina"
       ],
       [
         "كيف يكون رمي الجمرات؟",
@@ -717,8 +725,9 @@ window.RAFIQ_FIQH = {
     [
       "عرفة ومزدلفة ومنى",
       [
-        "officialhaj",
-        "risala"
+        "risala",
+        "khalil",
+        "dakhiraMina"
       ],
       [
         "ما حكم المبيت بمنى والتعجل؟",
@@ -736,26 +745,30 @@ window.RAFIQ_FIQH = {
     [
       "التحلل والهدي والفدية",
       [
-        "officialhaj",
-        "risala"
+        "risala",
+        "khalil",
+        "dakhiraJam",
+        "ifadafemale"
       ],
       [
         "ما الفرق بين التحلل الأصغر والأكبر؟",
-        "في الحج يحصل التحلل الأصغر برمي جمرة العقبة على الوجه المعتبر، وتبقى أحكام المباشرة الزوجية ويكره الطيب. التحلل الأكبر بعد الإفاضة واستكمال ما بقي من الأركان على وجهه. في العمرة يلزم إتمام الطواف والسعي ثم الحلق أو التقصير."
+        "في الحج يتحلل الحاج التحلل الأصغر بالرمي الصحيح لجمرة العقبة: يجوز له اللباس والحلق، وتبقى محظورات النساء (الجماع ومقدماته وعقد النكاح) وصيد البر، ويكره الطيب إلى التحلل الأكبر. ويتم التحلل الأكبر بالإفاضة والحلق أو التقصير واستكمال ما بقي من الأركان، ومنها السعي إن لم يؤده. أما العمرة فبعد الطواف والسعي والحلق أو التقصير."
       ],
       [
         "Quelle différence entre premier et grand tahallul ?",
-        "Au Hajj, le premier tahallul intervient par le lancer valide à Aqaba ; les restrictions d’intimité subsistent et le parfum reste déconseillé. Le grand tahallul suit l’Ifada et l’accomplissement des piliers restants. En Omra, il faut le tawaf, le saï puis la coupe ou le rasage."
+        "La première désacralisation suit la lapidation valide de Jamrat al-Aqaba : vêtements et coupe des cheveux deviennent permis. Les rapports et leurs préliminaires, le contrat de mariage et la chasse terrestre demeurent interdits ; le parfum est déconseillé jusqu’à la désacralisation complète, après l’Ifada, la coupe des cheveux et les piliers restants, dont le saï s’il manque. Pour la Omra : tawaf, saï puis coupe des cheveux."
       ],
       [
         "What is the difference between partial and full release from ihram?",
-        "In Hajj, partial release follows valid stoning of Aqabah; intimacy remains restricted and perfume disliked. Full release follows Ifadah and completion of remaining pillars. In Umrah, complete tawaf, sa’i and shaving or trimming."
+        "The first release follows valid stoning of Jamrat al-Aqabah: ordinary clothing and hair cutting become permitted. Sexual relations and their preliminaries, marriage contracts and land hunting remain prohibited; perfume is disliked until full release, after Ifadah, hair cutting and any remaining pillars, including Sa’i if not yet performed. For Umrah: tawaf, Sa’i, then hair cutting."
       ]
     ],
     [
       "التحلل والهدي والفدية",
       [
-        "officialhaj",
+        "risala",
+        "khalil",
+        "fidya",
         "ashur"
       ],
       [
@@ -848,24 +861,110 @@ window.RAFIQ_FIQH = {
         "What is the status of farewell tawaf and visiting Madinah?",
         "Farewell tawaf is recommended after completing the rites before leaving Makkah. It does not replace Ifadah, and simply omitting it requires no hady. Visiting Madinah and the Prophet’s Mosque is legitimate but not a pillar of Hajj or Umrah."
       ]
+    ],
+    [
+      "الإحرام والميقات",
+      [
+        "khalil",
+        "prohibitions",
+        "risala",
+        "mudawanaHajj2"
+      ],
+      [
+        "ما المحظورات على الرجل والمرأة؟",
+        "تجنّب تعمّد إزالة شعر الرأس أو البدن، وقص الأظافر، واستعمال العطور والتطيب، ودهن الرأس واللحية للترفه. يُمنع الجماع ومقدماته بشهوة وعقد النكاح، وصيد حيوان البر البري أو الإعانة عليه. واجتنب الخصام والسباب وإيذاء الناس. ليست آثار هذه الأفعال واحدة؛ اسأل المرشد إذا وقع شيء منها."
+      ],
+      [
+        "Interdits communs aux hommes et aux femmes",
+        "Évitez d’enlever volontairement les cheveux ou poils, de couper les ongles, d’appliquer du parfum et d’huiler la tête ou la barbe pour l’agrément. Sont interdits les rapports sexuels et gestes de désir, le contrat de mariage, la chasse aux animaux terrestres sauvages et l’aide à cette chasse. Évitez disputes, insultes et nuisances. Les conséquences diffèrent : consultez le guide."
+      ],
+      [
+        "Prohibitions for both men and women",
+        "Avoid deliberately removing head or body hair, cutting nails, applying fragrance, and oiling the head or beard for comfort or adornment. Sexual relations and lustful acts, marriage contracts, hunting wild land animals or assisting in hunting are prohibited. Avoid quarrels, insults and harming others. The consequences differ; consult the guide if anything occurs."
+      ]
+    ],
+    [
+      "الإحرام والميقات",
+      [
+        "mencloth",
+        "prohibitions",
+        "risala"
+      ],
+      [
+        "ماذا لا يلبس الرجل المحرم؟",
+        "يلبس إزارًا ورداءً ونعلين مناسبين. لا يلبس القميص والسروال والملابس الداخلية والجوارب والقفاز ونحوها مما يحيط بالعضو على هيئة اللباس المعتاد، ولا الخاتم، ولا يغطي رأسه أو وجهه بما يعد ساترًا ملاصقًا. المقصود هيئة اللباس لا مجرد وجود الخياطة في طرف الإزار أو الرداء. للضرورة والعجز أحكام خاصة."
+      ],
+      [
+        "Que doit éviter l’homme ?",
+        "Portez un izar, un rida et des sandales appropriées. Évitez chemise, pantalon, sous-vêtements, chaussettes, gants et autres vêtements ajustés aux membres, ainsi que la bague. Ne couvrez pas la tête ou le visage par un tissu posé dessus. L’interdit porte sur la forme du vêtement, non sur une simple couture à son bord. Des règles particulières existent en cas de nécessité."
+      ],
+      [
+        "What should men avoid wearing?",
+        "Wear an izar, rida and suitable sandals. Avoid shirts, trousers, underwear, socks, gloves and other garments fitted around limbs, and rings. Do not cover the head or face with material resting on it. The prohibition concerns the way a garment is worn, not a mere seam along an edge. Necessity and inability have specific rulings."
+      ]
+    ],
+    [
+      "الإحرام والميقات",
+      [
+        "womencloth",
+        "risala",
+        "aliish"
+      ],
+      [
+        "ماذا تلبس المرأة المحرمة؟",
+        "تلبس لباسها الساتر المعتاد وحجابها، والجوارب والحذاء؛ لا يشترط لون معين. لا تلبس القفازين ولا تغطي وجهها بالنقاب المعتاد. وعند الحاجة إلى الستر عن نظر الرجال يجيز المذهب إسدال الثوب دون تثبيته على الوجه بغرز أو ربط. تسأل المرشدة عن الحالات الخاصة، ومنها الكمامة اللازمة صحيًا."
+      ],
+      [
+        "Que porte la femme ?",
+        "Portez vos vêtements couvrants habituels, votre voile, vos chaussettes et chaussures ; aucune couleur n’est imposée. Évitez les gants et le niqab. Pour se protéger des regards, le rite permet de laisser retomber un tissu sans l’attacher ni l’épingler au visage. Demandez conseil dans les cas particuliers, dont le masque médical nécessaire."
+      ],
+      [
+        "What should women wear?",
+        "Wear your usual modest clothing, head covering, socks and shoes; no particular color is required. Do not wear gloves or the usual niqab. To shield against men's gaze, the school permits draping cloth without fastening or pinning it to the face. Ask the guide about special cases, including a medically necessary mask."
+      ]
+    ],
+    [
+      "الإحرام والميقات",
+      [
+        "risala",
+        "prohibitions",
+        "mudawanaHajj2"
+      ],
+      [
+        "ما الذي يجوز لي أثناء الإحرام؟",
+        "يجوز تبديل ثوبي الإحرام بلباس جائز والتوضؤ والاغتسال دون تعمّد نتف الشعر أو التطيب. يمكن الجلوس في الظل داخل المباني والخيام، وحمل ما يحتاج إليه الحاج. يجوز قص ما انكسر من الظفر بقدر الحاجة. أما ضمادات العلاج وستر الوجه أو الرأس للضرورة وأحكام التظلل المتحرك فلها تفصيل؛ لا توقف علاجًا لازمًا، واسأل المرشد."
+      ],
+      [
+        "Qu’est-ce qui est permis ?",
+        "Vous pouvez remplacer les vêtements d’ihram par une tenue autorisée, faire les ablutions ou vous laver sans arracher volontairement les cheveux ni vous parfumer. Vous pouvez rester à l’ombre des bâtiments et tentes et porter le nécessaire. Un ongle cassé peut être écourté selon le besoin. Pansements, protection médicale et ombrage mobile ont des détails : n’interrompez pas un traitement nécessaire ; consultez le guide."
+      ],
+      [
+        "What is permitted?",
+        "You may change ihram garments for permissible ones, perform ablution and wash without deliberately removing hair or applying fragrance. Sit in the shade of buildings or tents and carry necessities. Trim a broken nail as needed. Dressings, medical covering and portable shade have detailed rules; do not discontinue necessary treatment. Ask your guide."
+      ]
+    ],
+    [
+      "الإحرام والميقات",
+      [
+        "risala",
+        "fidya",
+        "mudawanaHajj2"
+      ],
+      [
+        "ماذا لو ارتكبت محظورًا؟",
+        "أزل المحظور حين تتذكر إن أمكن، وأخبر المرشد بما وقع ومدته وسبب الضرورة إن وجدت. الفدية عند وجوبها لها في محظورات مخصوصة خيارات: صيام 3 أيام، أو إطعام 6 مساكين (مدّان لكل واحد)، أو ذبح شاة. أما الجماع في بعض أوقات النسك فقد يفسده، ولصيد البر جزاء خاص، وليس كل مخالفة مفسدة للحج."
+      ],
+      [
+        "Que faire en cas d’interdit commis ?",
+        "Cessez l’acte dès que possible et expliquez au guide sa nature, sa durée et l’éventuelle nécessité. Pour certains interdits, la fidya, si due, offre un choix : jeûner 3 jours, nourrir 6 personnes démunies (2 mudd chacune), ou sacrifier un mouton. Les rapports sexuels à certaines étapes peuvent invalider le rite ; la chasse a sa compensation propre. Tout interdit ne rend pas le Hajj invalide."
+      ],
+      [
+        "What if I violate a prohibition?",
+        "Stop the prohibited action when possible and tell the guide what happened, its duration and any necessity. For certain violations, if fidyah is due, choose between fasting 3 days, feeding 6 needy people (2 mudd each), or sacrificing a sheep. Intercourse at certain stages can invalidate the rite; hunting has separate compensation. Not every violation invalidates Hajj."
+      ]
     ]
   ],
   "sources": {
-    "muwatta": {
-      "url": "https://www.islamweb.net/ar/library/content/7/801/",
-      "ar": [
-        "الموطأ — الإمام مالك",
-        "باب ما تفعل الحائض في الحج"
-      ],
-      "fr": [
-        "Al-Muwatta — Imam Malik",
-        "Rites de la femme menstruée"
-      ],
-      "en": [
-        "Al-Muwatta — Imam Malik",
-        "Rites during menstruation"
-      ]
-    },
     "officialhaj": {
       "url": "https://www.affaires-religieuses.tn/storage/app/public/hajj2025/dalil-haj.pdf",
       "ar": [
@@ -897,198 +996,423 @@ window.RAFIQ_FIQH = {
       ]
     },
     "womencloth": {
-      "url": "https://www.islamweb.net/ar/library/content/24/1838/",
+      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "محرمات الإحرام ولباس المرأة"
+        "مختصر خليل — خليل بن إسحاق",
+        "فصل محظورات الإحرام: لباس المرأة"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Interdits de l’ihram et tenue de la femme"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Interdits de l’ihram : tenue féminine"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Ihram prohibitions and women's clothing"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Ihram prohibitions: women's clothing"
       ]
     },
     "saiwomen": {
-      "url": "https://www.dar-alifta.org/ar/Fatwa/Details/19762/",
+      "url": "https://babelmadina.com/livre/s_fdhakhira/561",
       "ar": [
-        "دار الإفتاء المصرية",
-        "بحث حكم السعي للحائض وذكر قول المالكية"
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد الرابع: السعي"
       ],
       "fr": [
-        "Dar al-Ifta d’Égypte",
-        "Saï pendant les règles et avis malékite"
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Le saï"
       ],
       "en": [
-        "Egyptian Dar al-Ifta",
-        "Sa’i during menstruation and the Maliki view"
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Sa’i"
       ]
     },
     "qiranwomen": {
-      "url": "https://www.islamweb.org/ar/library/content/24/1888/",
+      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "إرداف الحج على العمرة لخوف الفوات أو الحيض"
+        "مختصر خليل — خليل بن إسحاق",
+        "كتاب الحج: إرداف الحج على العمرة لخوف الفوات أو الحيض"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Joindre le Hajj à la Omra en cas de risque de manquer Arafat"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Joindre le Hajj à la Omra en cas de risque de manquer Arafat ou de règles"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Joining Hajj to Umrah due to risk of missing Arafat"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Joining Hajj to Umrah in case of risk of missing Arafat or menstruation"
       ]
     },
     "ifadafemale": {
-      "url": "https://www.islamweb.net/ar/library/content/77/1924/",
+      "url": "https://babelmadina.com/livre/s_fdhakhira/566",
       "ar": [
-        "شرح الزرقاني على الموطأ",
-        "باب إفاضة الحائض"
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد التاسع: طواف الإفاضة"
       ],
       "fr": [
-        "Commentaire d’Al-Zurqani sur le Muwatta",
-        "Tawaf d’Ifada et menstruation"
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Tawaf al-Ifada"
       ],
       "en": [
-        "Al-Zurqani’s commentary on the Muwatta",
-        "Tawaf al-Ifadah and menstruation"
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Tawaf al-Ifadah"
       ]
     },
     "purity": {
-      "url": "https://www.islamweb.com/ar/library/content/24/383/",
+      "url": "https://babelmadina.com/livre/s_fmawahib/141",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "علامات الطهر"
+        "مواهب الجليل — الحطاب",
+        "فصل في بيان حكم الحيض والنفاس: الطهر"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Signes de la fin des règles"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Règles, lochies et pureté"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Signs of ritual purity"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Menstruation, postpartum bleeding and purity"
       ]
     },
     "habit": {
-      "url": "https://www.islamweb.net/amp/ar/library/content/24/381/",
+      "url": "https://babelmadina.com/livre/s_fmawahib/140",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "استظهار المعتادة"
+        "مواهب الجليل — الحطاب",
+        "فصل في بيان حكم الحيض والنفاس: المدة والاستظهار"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Prolongation de la durée habituelle"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Durée des règles et prolongation"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Extension of the usual menstrual duration"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Menstrual duration and extension"
       ]
     },
     "intermittent": {
-      "url": "https://www.islamweb.net/ar/library/content/24/379/",
+      "url": "https://babelmadina.com/livre/s_fmawahib/141",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "تلفيق أيام الدم"
+        "مواهب الجليل — الحطاب",
+        "فصل في بيان حكم الحيض والنفاس: التلفيق"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Décompte des jours de saignement intermittent"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Saignements intermittents"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Counting intermittent bleeding days"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Intermittent bleeding"
       ]
     },
     "nifas": {
-      "url": "https://islamweb.net/ar/library/content/24/394/",
+      "url": "https://babelmadina.com/livre/s_fmawahib/142",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "أحكام النفاس"
+        "مواهب الجليل — الحطاب",
+        "فصل في بيان حكم الحيض والنفاس"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Règles des lochies"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Règles et lochies"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Postpartum bleeding"
+        "Mawahib al-Jalil — Al-Hattab",
+        "Menstruation and postpartum bleeding"
       ]
     },
     "quranwomen": {
-      "url": "https://www.islamweb.net/ar/library/content/24/391/",
+      "url": "https://shamela.org/pdf/e72c1689925a8bca88ac1fb6957ad3c5",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "قراءة الحائض القرآن ومس المصحف"
+        "منح الجليل شرح مختصر خليل — محمد عليش",
+        "كتاب الطهارة: الحيض وأحكام قراءة القرآن ومس المصحف"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Lecture du Coran pendant les règles"
+        "Minah al-Jalil — Muhammad Ulaych",
+        "Purification : règles, récitation et contact avec le Mus’haf"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Quran recitation during menstruation"
+        "Minah al-Jalil — Muhammad Ulayish",
+        "Purification: menstruation, recitation and handling the Mus’haf"
       ]
     },
     "miqat": {
-      "url": "https://www.islamweb.net/ar/library/content/24/1723/",
+      "url": "https://babelmadina.com/livre/s_fdhakhira/558",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "المواقيت والإحرام"
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد الأول: الإحرام والمواقيت"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Miqat et ihram"
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Ihram et miqat"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Miqat and ihram"
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Ihram and miqat"
       ]
     },
     "mencloth": {
-      "url": "https://www.islamweb.net/ar/library/content/24/1844/",
+      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "لباس الرجل المحرم"
+        "مختصر خليل — خليل بن إسحاق",
+        "فصل محظورات الإحرام: لباس الرجل"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Tenue de l’homme en ihram"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Interdits de l’ihram : tenue masculine"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Men’s clothing in ihram"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Ihram prohibitions: men's clothing"
       ]
     },
     "prohibitions": {
-      "url": "https://www.islamweb.net/ar/library/content/24/40/?idfrom=1838&idto=1905",
+      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "فصل محرمات الإحرام"
+        "مختصر خليل — خليل بن إسحاق",
+        "فصل في محظورات الإحرام"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Interdits de l’ihram"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Chapitre des interdits de l’ihram"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Ihram prohibitions"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Chapter on ihram prohibitions"
       ]
     },
     "fidya": {
-      "url": "https://www.islamweb.net/amp/ar/library/content/24/1877/",
+      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
       "ar": [
-        "منح الجليل — الشيخ عليش",
-        "أحكام الفدية"
+        "مختصر خليل — خليل بن إسحاق",
+        "كتاب الحج: الفدية في محظورات الإحرام"
       ],
       "fr": [
-        "Minah al-Jalil — Cheikh Ulaych",
-        "Règles de la fidya"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "La fidya liée aux interdits de l’ihram"
       ],
       "en": [
-        "Minah al-Jalil — Shaykh Ulayish",
-        "Fidyah rules"
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Fidyah for ihram prohibitions"
+      ]
+    },
+    "risala": {
+      "url": "https://babelmadina.com/livre/s_frisala/29",
+      "ar": [
+        "الرسالة — ابن أبي زيد القيرواني",
+        "باب في الحج والعمرة"
+      ],
+      "fr": [
+        "Al-Risala — Ibn Abi Zayd al-Qayrawani",
+        "Chapitre du Hajj et de la Omra"
+      ],
+      "en": [
+        "Al-Risala — Ibn Abi Zayd al-Qayrawani",
+        "Chapter on Hajj and Umrah"
+      ]
+    },
+    "mudawana": {
+      "url": "https://babelmadina.com/livre/s_fmudawwana",
+      "ar": [
+        "المدوّنة الكبرى — الإمام سحنون",
+        "كتابا الحج الأول والثاني؛ رواية ابن القاسم"
+      ],
+      "fr": [
+        "Al-Mudawwana al-Kubra — Sahnoun",
+        "Livres du Hajj I et II"
+      ],
+      "en": [
+        "Al-Mudawwana al-Kubra — Sahnun",
+        "Books of Hajj I and II"
+      ]
+    },
+    "mudawanaHajj2": {
+      "url": "https://babelmadina.com/livre/s_fmudawwana/372",
+      "ar": [
+        "المدوّنة الكبرى — الإمام سحنون",
+        "كتاب الحج الثاني، ج1 ص458 وما بعدها: الجماع والطيب واللباس"
+      ],
+      "fr": [
+        "Al-Mudawwana — Sahnoun",
+        "Hajj II, vol. 1, p. 458 et suiv. : rapports, parfum, vêtements"
+      ],
+      "en": [
+        "Al-Mudawwana — Sahnun",
+        "Hajj II, vol. 1, p. 458 ff.: intercourse, perfume, clothing"
+      ]
+    },
+    "khalil": {
+      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
+      "ar": [
+        "مختصر خليل — خليل بن إسحاق",
+        "كتاب الحج؛ وفصل محظورات الإحرام"
+      ],
+      "fr": [
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Livre du Hajj et chapitre des interdits de l’ihram"
+      ],
+      "en": [
+        "Mukhtasar Khalil — Khalil ibn Ishaq",
+        "Book of Hajj; chapter on ihram prohibitions"
+      ]
+    },
+    "aliish": {
+      "url": "https://shamela.org/pdf/e72c1689925a8bca88ac1fb6957ad3c5",
+      "ar": [
+        "منح الجليل شرح مختصر خليل — محمد عليش",
+        "كتاب الحج والطهارة (نسخة رقمية كاملة)"
+      ],
+      "fr": [
+        "Minah al-Jalil — Muhammad Ulaych",
+        "Livres du Hajj et de la purification (texte intégral)"
+      ],
+      "en": [
+        "Minah al-Jalil — Muhammad Ulayish",
+        "Hajj and purification (complete digital copy)"
+      ]
+    },
+    "dardir": {
+      "url": "https://ablibrary.net/book_content/b/5553/28?lang=ar",
+      "ar": [
+        "الشرح الكبير — أحمد الدردير",
+        "كتاب الحج، ص28: أنواع النسك والقران"
+      ],
+      "fr": [
+        "Al-Sharh al-Kabir — Ahmad al-Dardir",
+        "Hajj, p. 28 : types de rite et qiran"
+      ],
+      "en": [
+        "Al-Sharh al-Kabir — Ahmad al-Dardir",
+        "Hajj, p. 28: types of rite and qiran"
+      ]
+    },
+    "hattab": {
+      "url": "https://babelmadina.com/livre/s_fmawahib",
+      "ar": [
+        "مواهب الجليل في شرح مختصر خليل — الحطاب",
+        "كتاب الحج والطهارة (النص الكامل)"
+      ],
+      "fr": [
+        "Mawahib al-Jalil — Al-Hattab",
+        "Hajj et purification (texte intégral)"
+      ],
+      "en": [
+        "Mawahib al-Jalil — Al-Hattab",
+        "Hajj and purification (complete text)"
+      ]
+    },
+    "dakhiraIhram": {
+      "url": "https://babelmadina.com/livre/s_fdhakhira/558",
+      "ar": [
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد الأول: الإحرام"
+      ],
+      "fr": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : L’ihram"
+      ],
+      "en": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Ihram"
+      ]
+    },
+    "tawaf": {
+      "url": "https://babelmadina.com/livre/s_fdhakhira/560",
+      "ar": [
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد الثالث: الطواف"
+      ],
+      "fr": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Le tawaf"
+      ],
+      "en": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Tawaf"
+      ]
+    },
+    "arafat": {
+      "url": "https://babelmadina.com/livre/s_fdhakhira/562",
+      "ar": [
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد الخامس: الوقوف بعرفة"
+      ],
+      "fr": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : La station à Arafat"
+      ],
+      "en": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Standing at Arafat"
+      ]
+    },
+    "dakhiraMuz": {
+      "url": "https://babelmadina.com/livre/s_fdhakhira/563",
+      "ar": [
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد السادس: الدفع إلى مزدلفة"
+      ],
+      "fr": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Vers Muzdalifa"
+      ],
+      "en": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Proceeding to Muzdalifah"
+      ]
+    },
+    "dakhiraJam": {
+      "url": "https://babelmadina.com/livre/s_fdhakhira/564",
+      "ar": [
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد السابع: جمرة العقبة"
+      ],
+      "fr": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Jamrat al-Aqaba"
+      ],
+      "en": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Jamrat al-Aqabah"
+      ]
+    },
+    "dakhiraHair": {
+      "url": "https://babelmadina.com/livre/s_fdhakhira/565",
+      "ar": [
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد الثامن: الحلاق والذبائح وترتيبهما مع الرمي، ج3 ص266 وما بعدها"
+      ],
+      "fr": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Rasage, sacrifice et ordre, vol. 3, p. 266 et suiv."
+      ],
+      "en": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Haircut, sacrifice and order, vol. 3, p. 266 ff."
+      ]
+    },
+    "dakhiraMina": {
+      "url": "https://babelmadina.com/livre/s_fdhakhira/567",
+      "ar": [
+        "الذخيرة — شهاب الدين القرافي",
+        "كتاب الحج: المقصد العاشر: رمي منى"
+      ],
+      "fr": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Livre du Hajj : Lapidation à Mina"
+      ],
+      "en": [
+        "Al-Dhakhira — Al-Qarafi",
+        "Book of Hajj: Stoning at Mina"
+      ]
+    },
+    "ashur": {
+      "url": "https://tafsir.app/ibn-aashoor/2/196",
+      "ar": [
+        "التحرير والتنوير — محمد الطاهر بن عاشور",
+        "تفسير سورة البقرة، الآية 196: إتمام النسك والهدي والفدية"
+      ],
+      "fr": [
+        "Al-Tahrir wa al-Tanwir — Mohamed Tahar Ibn Achour",
+        "Al-Baqara, verset 196 : accomplissement du rite, hady et fidya"
+      ],
+      "en": [
+        "Al-Tahrir wa al-Tanwir — Muhammad al-Tahir Ibn Ashur",
+        "Al-Baqarah, verse 196: completing the rite, hady and fidyah"
       ]
     }
   },
@@ -1184,5 +1508,510 @@ window.RAFIQ_FIQH = {
       "allWomen": "View all women’s rulings",
       "note": "This educational guide is proposed according to the Maliki school. Consult your guide about individual cases and follow the official mission for arrangements."
     }
+  },
+  "practical": {
+    "ihram": [
+      [
+        "الإحرام والميقات",
+        [
+          "risala",
+          "dakhiraIhram",
+          "miqat"
+        ],
+        [
+          "كيف أستعد قبل الإحرام؟",
+          "اغتسل للإحرام (حتى الحائض والنفساء)، ونظّف البدن وقصّ الأظافر وأزل الشعر الذي تحتاج إلى إزالته قبل عقد النية. ارتد لباسك، وصلِّ إن كنت ممن تجوز له الصلاة ثم انوِ حجك أو عمرتك ولبِّ. الغسل والصلاة ليسا شرطًا؛ لا تتجاوز الميقات انتظارًا لهما."
+        ],
+        [
+          "Comment se préparer ?",
+          "Prenez le bain préparatoire, même pendant les règles ou les lochies. Faites votre toilette, coupez les ongles et les poils nécessaires avant l’intention. Habillez-vous, priez si vous le pouvez, puis formulez l’intention et la talbiya. Ne franchissez pas le miqat en attendant le bain ou la prière."
+        ],
+        [
+          "How do I prepare?",
+          "Take the preparatory bath, even during menstruation or postpartum bleeding. Clean yourself and trim nails and any necessary hair before the intention. Dress, pray if eligible, then make the intention and talbiyah. Do not cross the miqat while waiting for the bath or prayer."
+        ]
+      ],
+      [
+        "الإحرام والميقات",
+        [
+          "risala",
+          "miqat"
+        ],
+        [
+          "أين أحرم إذا سافرت من تونس؟",
+          "ميقات أهل المغرب في كتب المذهب هو الجحفة، ومن مرّ بذي الحليفة يحرم منها. في الطائرة يكون الإحرام عند محاذاة الميقات أو قبلها احتياطًا، ولا ينتظر الوصول إلى جدة أو الفندق. اسأل المرشد قبل الرحلة عن المسار الفعلي. ومن تحلّل من عمرة التمتع وأقام بمكة يحرم بالحج من مكة."
+        ],
+        [
+          "Où entrer en ihram en venant de Tunisie ?",
+          "Al-Juhfa est le miqat traditionnel des voyageurs du Maghreb. Celui qui passe par Dhu al-Hulayfa y entre en ihram. En avion, faites l’intention au niveau du miqat ou légèrement avant, sans attendre Djeddah ni l’hôtel. Confirmez le trajet avec le guide. Le pèlerin en tamattu ayant terminé sa Omra entre en ihram pour le Hajj à La Mecque."
+        ],
+        [
+          "Where do I enter ihram from Tunisia?",
+          "Al-Juhfah is the traditional miqat for travelers from the Maghreb; anyone passing Dhu al-Hulayfah enters ihram there. On a flight, enter ihram at or before the miqat alignment, not at Jeddah or the hotel. Confirm the actual route with the guide. A tamattu pilgrim who has completed Umrah enters ihram for Hajj in Makkah."
+        ]
+      ],
+      [
+        "الإحرام والميقات",
+        [
+          "khalil",
+          "prohibitions",
+          "risala",
+          "mudawanaHajj2"
+        ],
+        [
+          "ما المحظورات على الرجل والمرأة؟",
+          "تجنّب تعمّد إزالة شعر الرأس أو البدن، وقص الأظافر، واستعمال العطور والتطيب، ودهن الرأس واللحية للترفه. يُمنع الجماع ومقدماته بشهوة وعقد النكاح، وصيد حيوان البر البري أو الإعانة عليه. واجتنب الخصام والسباب وإيذاء الناس. ليست آثار هذه الأفعال واحدة؛ اسأل المرشد إذا وقع شيء منها."
+        ],
+        [
+          "Interdits communs aux hommes et aux femmes",
+          "Évitez d’enlever volontairement les cheveux ou poils, de couper les ongles, d’appliquer du parfum et d’huiler la tête ou la barbe pour l’agrément. Sont interdits les rapports sexuels et gestes de désir, le contrat de mariage, la chasse aux animaux terrestres sauvages et l’aide à cette chasse. Évitez disputes, insultes et nuisances. Les conséquences diffèrent : consultez le guide."
+        ],
+        [
+          "Prohibitions for both men and women",
+          "Avoid deliberately removing head or body hair, cutting nails, applying fragrance, and oiling the head or beard for comfort or adornment. Sexual relations and lustful acts, marriage contracts, hunting wild land animals or assisting in hunting are prohibited. Avoid quarrels, insults and harming others. The consequences differ; consult the guide if anything occurs."
+        ]
+      ],
+      [
+        "الإحرام والميقات",
+        [
+          "mencloth",
+          "prohibitions",
+          "risala"
+        ],
+        [
+          "ماذا لا يلبس الرجل المحرم؟",
+          "يلبس إزارًا ورداءً ونعلين مناسبين. لا يلبس القميص والسروال والملابس الداخلية والجوارب والقفاز ونحوها مما يحيط بالعضو على هيئة اللباس المعتاد، ولا الخاتم، ولا يغطي رأسه أو وجهه بما يعد ساترًا ملاصقًا. المقصود هيئة اللباس لا مجرد وجود الخياطة في طرف الإزار أو الرداء. للضرورة والعجز أحكام خاصة."
+        ],
+        [
+          "Que doit éviter l’homme ?",
+          "Portez un izar, un rida et des sandales appropriées. Évitez chemise, pantalon, sous-vêtements, chaussettes, gants et autres vêtements ajustés aux membres, ainsi que la bague. Ne couvrez pas la tête ou le visage par un tissu posé dessus. L’interdit porte sur la forme du vêtement, non sur une simple couture à son bord. Des règles particulières existent en cas de nécessité."
+        ],
+        [
+          "What should men avoid wearing?",
+          "Wear an izar, rida and suitable sandals. Avoid shirts, trousers, underwear, socks, gloves and other garments fitted around limbs, and rings. Do not cover the head or face with material resting on it. The prohibition concerns the way a garment is worn, not a mere seam along an edge. Necessity and inability have specific rulings."
+        ]
+      ],
+      [
+        "الإحرام والميقات",
+        [
+          "womencloth",
+          "risala",
+          "aliish"
+        ],
+        [
+          "ماذا تلبس المرأة المحرمة؟",
+          "تلبس لباسها الساتر المعتاد وحجابها، والجوارب والحذاء؛ لا يشترط لون معين. لا تلبس القفازين ولا تغطي وجهها بالنقاب المعتاد. وعند الحاجة إلى الستر عن نظر الرجال يجيز المذهب إسدال الثوب دون تثبيته على الوجه بغرز أو ربط. تسأل المرشدة عن الحالات الخاصة، ومنها الكمامة اللازمة صحيًا."
+        ],
+        [
+          "Que porte la femme ?",
+          "Portez vos vêtements couvrants habituels, votre voile, vos chaussettes et chaussures ; aucune couleur n’est imposée. Évitez les gants et le niqab. Pour se protéger des regards, le rite permet de laisser retomber un tissu sans l’attacher ni l’épingler au visage. Demandez conseil dans les cas particuliers, dont le masque médical nécessaire."
+        ],
+        [
+          "What should women wear?",
+          "Wear your usual modest clothing, head covering, socks and shoes; no particular color is required. Do not wear gloves or the usual niqab. To shield against men's gaze, the school permits draping cloth without fastening or pinning it to the face. Ask the guide about special cases, including a medically necessary mask."
+        ]
+      ],
+      [
+        "الإحرام والميقات",
+        [
+          "risala",
+          "prohibitions",
+          "mudawanaHajj2"
+        ],
+        [
+          "ما الذي يجوز لي أثناء الإحرام؟",
+          "يجوز تبديل ثوبي الإحرام بلباس جائز والتوضؤ والاغتسال دون تعمّد نتف الشعر أو التطيب. يمكن الجلوس في الظل داخل المباني والخيام، وحمل ما يحتاج إليه الحاج. يجوز قص ما انكسر من الظفر بقدر الحاجة. أما ضمادات العلاج وستر الوجه أو الرأس للضرورة وأحكام التظلل المتحرك فلها تفصيل؛ لا توقف علاجًا لازمًا، واسأل المرشد."
+        ],
+        [
+          "Qu’est-ce qui est permis ?",
+          "Vous pouvez remplacer les vêtements d’ihram par une tenue autorisée, faire les ablutions ou vous laver sans arracher volontairement les cheveux ni vous parfumer. Vous pouvez rester à l’ombre des bâtiments et tentes et porter le nécessaire. Un ongle cassé peut être écourté selon le besoin. Pansements, protection médicale et ombrage mobile ont des détails : n’interrompez pas un traitement nécessaire ; consultez le guide."
+        ],
+        [
+          "What is permitted?",
+          "You may change ihram garments for permissible ones, perform ablution and wash without deliberately removing hair or applying fragrance. Sit in the shade of buildings or tents and carry necessities. Trim a broken nail as needed. Dressings, medical covering and portable shade have detailed rules; do not discontinue necessary treatment. Ask your guide."
+        ]
+      ],
+      [
+        "الإحرام والميقات",
+        [
+          "risala",
+          "fidya",
+          "mudawanaHajj2"
+        ],
+        [
+          "ماذا لو ارتكبت محظورًا؟",
+          "أزل المحظور حين تتذكر إن أمكن، وأخبر المرشد بما وقع ومدته وسبب الضرورة إن وجدت. الفدية عند وجوبها لها في محظورات مخصوصة خيارات: صيام 3 أيام، أو إطعام 6 مساكين (مدّان لكل واحد)، أو ذبح شاة. أما الجماع في بعض أوقات النسك فقد يفسده، ولصيد البر جزاء خاص، وليس كل مخالفة مفسدة للحج."
+        ],
+        [
+          "Que faire en cas d’interdit commis ?",
+          "Cessez l’acte dès que possible et expliquez au guide sa nature, sa durée et l’éventuelle nécessité. Pour certains interdits, la fidya, si due, offre un choix : jeûner 3 jours, nourrir 6 personnes démunies (2 mudd chacune), ou sacrifier un mouton. Les rapports sexuels à certaines étapes peuvent invalider le rite ; la chasse a sa compensation propre. Tout interdit ne rend pas le Hajj invalide."
+        ],
+        [
+          "What if I violate a prohibition?",
+          "Stop the prohibited action when possible and tell the guide what happened, its duration and any necessity. For certain violations, if fidyah is due, choose between fasting 3 days, feeding 6 needy people (2 mudd each), or sacrificing a sheep. Intercourse at certain stages can invalidate the rite; hunting has separate compensation. Not every violation invalidates Hajj."
+        ]
+      ]
+    ],
+    "tawaf": [
+      [
+        "الطواف والسعي",
+        [
+          "risala",
+          "tawaf"
+        ],
+        [
+          "كيف أصحّح طوافي؟",
+          "توضّأ وراعِ طهارة الثوب والبدن وستر العورة. ابدأ من محاذاة الحجر الأسود واترك الكعبة عن يسارك وطف خارج الحِجر والشاذروان. أكمل 7 دورات. لا يلزم لمس الحجر، ولا تتخذ مزاحمة الناس وسيلة لذلك. لا تدخل الحِجر في مسار الطواف."
+        ],
+        [
+          "Comment accomplir correctement le tawaf ?",
+          "Faites les ablutions, veillez à la pureté du corps et des vêtements et couvrez les parties requises. Commencez à hauteur de la Pierre noire, Kaaba à gauche, en restant à l’extérieur du Hijr et du soubassement. Faites 7 tours. Nul besoin de toucher la pierre ni de bousculer les autres."
+        ],
+        [
+          "How do I perform tawaf correctly?",
+          "Perform ablution, ensure bodily and clothing purity, and cover the required parts. Start aligned with the Black Stone, Kaaba on your left, outside the Hijr and building base. Complete 7 circuits. Touching the stone is not required; never push others."
+        ]
+      ],
+      [
+        "الطواف والسعي",
+        [
+          "risala",
+          "tawaf",
+          "officialhaj"
+        ],
+        [
+          "ماذا أقول وماذا أفعل بعد الطواف؟",
+          "اذكر الله وادع بما تحفظه وتفهمه؛ لا دعاء مخصوص واجب لكل شوط. صلّ ركعتي الطواف في موضع آمن من المسجد، والأفضل عند المقام إن أمكن دون مزاحمة. إذا انقطع وضوؤك أو توقفت بسبب الصلاة المكتوبة فارجع إلى ركن الأسئلة أو استفسر من المرشد عن طريقة الاستكمال."
+        ],
+        [
+          "Que dire et que faire ensuite ?",
+          "Invoquez Allah avec les paroles que vous connaissez et comprenez ; aucune formule distincte n’est obligatoire à chaque tour. Accomplissez les 2 unités de prière dans un endroit sûr, de préférence près du Maqam si possible sans foule. Si les ablutions sont rompues ou que la prière obligatoire interrompt le tawaf, consultez les questions ou le guide pour reprendre correctement."
+        ],
+        [
+          "What do I say and do afterward?",
+          "Remember Allah and supplicate in words you know and understand; no distinct obligatory prayer exists for each circuit. Perform the 2 tawaf prayer units somewhere safe, preferably by the Maqam if possible without crowding. If ablution breaks or congregational prayer interrupts tawaf, consult the questions section or guide for correct resumption."
+        ]
+      ]
+    ],
+    "sai": [
+      [
+        "الطواف والسعي",
+        [
+          "risala",
+          "saiwomen"
+        ],
+        [
+          "كيف أسعى بصورة صحيحة؟",
+          "السعي بعد طواف صحيح معتبر. يبدأ من الصفا إلى المروة (شوط 1)، ثم المروة إلى الصفا (شوط 2)، ويختتم عند المروة في الشوط 7. يستحب الوضوء للسعي، وليس شرطًا. إن حاضت المرأة بعد طواف صحيح فلها السعي. يسرع الرجل القادر بين العلامتين الخضراوين، وتمشي المرأة والمحتاج إلى التخفيف بهدوء."
+        ],
+        [
+          "Comment accomplir le saï ?",
+          "Le saï suit un tawaf valable. Safa vers Marwa constitue le trajet 1, le retour le trajet 2, et le trajet 7 se termine à Marwa. Les ablutions sont recommandées, non obligatoires. Si les règles commencent après un tawaf valable, la femme peut effectuer le saï. L’homme capable accélère entre les repères verts ; les femmes et personnes fragiles marchent calmement."
+        ],
+        [
+          "How do I perform Sa’i correctly?",
+          "Sa’i follows a valid tawaf. Safa to Marwah is passage 1, the return is passage 2, and passage 7 ends at Marwah. Ablution is recommended, not required. A woman whose period starts after a valid tawaf can perform Sa’i. Able men walk briskly between green markers; women and those needing ease walk calmly."
+        ]
+      ]
+    ],
+    "mina": [
+      [
+        "عرفة ومزدلفة ومنى",
+        [
+          "risala",
+          "officialhaj"
+        ],
+        [
+          "ما الذي أستعد له في منى؟",
+          "يوم 8 ذو الحجة يوم التروية. يتجه الحاج إلى منى وفق برنامج البعثة، والمتمتع يحرم بالحج قبل التوجه إليها. حافظ على صلاتك وتلبيتك، واستعد ليوم عرفة. لا تخرج عن المجموعة من أجل زيارة مكان ليس شرطًا في النسك."
+        ],
+        [
+          "Comment se préparer à Mina ?",
+          "Le 8 Dhou al-Hijja est le jour de Tarwiya. Suivez le programme de la mission vers Mina ; en tamattu, entrez en ihram pour le Hajj avant le départ. Préservez vos prières et la talbiya et préparez Arafat. Ne quittez pas votre groupe pour une visite non indispensable."
+        ],
+        [
+          "How do I prepare at Mina?",
+          "Dhul-Hijjah 8 is Tarwiyah. Follow the mission's schedule to Mina; tamattu pilgrims enter ihram for Hajj before leaving. Maintain prayer and talbiyah and prepare for Arafat. Do not leave the group for nonessential visits."
+        ]
+      ]
+    ],
+    "arafa": [
+      [
+        "عرفة ومزدلفة ومنى",
+        [
+          "arafat",
+          "khalil",
+          "risala"
+        ],
+        [
+          "أين أقف ومتى؟",
+          "الوقوف يعني الحضور داخل حدود عرفة، جالسًا أو قائمًا أو راكبًا. ليس صعود الجبل مطلوبًا. بعد الزوال يوم 9 احرص على البقاء إلى ما بعد الغروب؛ الركن عند المالكية إدراك شيء من ليلة النحر داخل عرفة قبل الفجر. إذا وقع طارئ، اتصل بالمرشد فورًا ولا تغادر وحدك."
+        ],
+        [
+          "Où et quand se tenir ?",
+          "La station signifie être à l’intérieur des limites d’Arafat, assis, debout ou en véhicule. Monter la montagne n’est pas requis. Après le zénith du jour 9, restez jusqu’après le coucher du soleil : le pilier malékite exige une présence pendant une partie de la nuit avant l’aube. En urgence, contactez immédiatement le guide."
+        ],
+        [
+          "Where and when do I stay?",
+          "Standing means being within Arafat’s boundaries, sitting, standing or riding. Climbing the mountain is not required. After midday on day 9, remain until after sunset: the Maliki pillar requires presence for part of the night before dawn. In an emergency, contact the guide immediately."
+        ]
+      ]
+    ],
+    "muz": [
+      [
+        "عرفة ومزدلفة ومنى",
+        [
+          "dakhiraMuz",
+          "risala",
+          "officialhaj"
+        ],
+        [
+          "هل يجب أن أبيت إلى الصباح؟",
+          "الواجب في المذهب النزول بمزدلفة ليلًا بقدر ما يحط الحاج رحله ونحو ذلك على تفصيل، والمبيت إلى الصبح سنة. أصل الجمع بين المغرب والعشاء بمزدلفة يراعى مع أحكام الأعذار. اتبع خطة البعثة، ولا تقرر وحدك مغادرتها قبل تحقق النزول المطلوب."
+        ],
+        [
+          "Dois-je rester jusqu’au matin ?",
+          "Le rite exige une halte nocturne à Muzdalifa d’une durée suffisante selon ses règles ; rester jusqu’au matin est une sunna. Le regroupement de Maghrib et Icha y suit les règles et exceptions. Suivez le programme de la mission et ne repartez pas de votre propre initiative avant la halte requise."
+        ],
+        [
+          "Must I stay until morning?",
+          "The school requires a sufficient night stop at Muzdalifah according to its rules; staying until morning is Sunnah. Combining Maghrib and Isha there is subject to the relevant rulings and exceptions. Follow the mission plan; do not leave on your own before the required stop."
+        ]
+      ]
+    ],
+    "jam": [
+      [
+        "عرفة ومزدلفة ومنى",
+        [
+          "dakhiraJam",
+          "risala"
+        ],
+        [
+          "كيف أرمي يوم النحر؟",
+          "يوم 10 تُرمى جمرة العقبة فقط. استعمل حصيات صغيرة، وارمِ كل حصاة منفردة حتى تصل إلى موضع الرمي. كبّر عند كل حصاة. لا تستعمل حذاءً أو أي جسم يؤذي غيرك. لا يشترط الوضوء. عند العجز الحقيقي، اسأل المرشد عن الإنابة ولا تعرض نفسك للخطر."
+        ],
+        [
+          "Comment lapider le jour du sacrifice ?",
+          "Le jour 10, seule Jamrat al-Aqaba est lapidée. Utilisez de petits cailloux, lancez-les un à un pour atteindre la zone prévue. Dites Allahu akbar à chaque lancer. N’utilisez ni chaussures ni objets dangereux. Les ablutions ne sont pas une condition. En cas d’incapacité réelle, demandez au guide si une délégation est possible."
+        ],
+        [
+          "How do I stone on the Day of Sacrifice?",
+          "On day 10, stone only Jamrat al-Aqabah. Use small pebbles, throwing them separately so that each reaches the designated area. Say Allahu akbar with each throw. Never use shoes or objects that hurt others. Ablution is not a condition. If genuinely unable, ask the guide about delegation."
+        ]
+      ]
+    ],
+    "hed": [
+      [
+        "التحلل والهدي والفدية",
+        [
+          "risala",
+          "dakhiraHair",
+          "khalil"
+        ],
+        [
+          "هل الهدي لازم لكل حاج؟",
+          "لا يجب على المفرد لمجرد إفراده. القارن والمتمتع عليهما الهدي عند تحقق شروطه. ولمن لم يجد الهدي الواجب للقران أو التمتع تفصيل في صيام 3 أيام في الحج و7 عند الرجوع. اسأل البعثة عن الإجراءات المعتمدة ولا تدفع لوسيط غير معتمد."
+        ],
+        [
+          "Le hady est-il obligatoire pour tous ?",
+          "Il n’est pas dû du seul fait d’un Hajj ifrad. Il s’impose au qiran et au tamattu sous leurs conditions. Pour celui qui ne trouve pas le hady obligatoire, le jeûne de 3 jours durant le Hajj et 7 au retour suit des règles détaillées. Demandez à la mission la procédure officielle."
+        ],
+        [
+          "Is hady obligatory for everyone?",
+          "It is not due merely because one performs ifrad. It is required for qiran and tamattu when the conditions are met. If the required hady is unavailable, fasting 3 days during Hajj and 7 upon return has detailed rules. Ask the mission about authorized arrangements."
+        ]
+      ]
+    ],
+    "trim": [
+      [
+        "التحلل والهدي والفدية",
+        [
+          "risala",
+          "dakhiraHair",
+          "khalil"
+        ],
+        [
+          "كيف أحلق أو أقصّر؟",
+          "الحلق أفضل للرجل، ويجوز التقصير من جميع الرأس لا من شعيرات قليلة فقط. المرأة تقصّر من أطراف شعرها قدر الأنملة تقريبًا، ولا تحلق للنسك. في العمرة يكون ذلك بعد السعي، وفي الحج بعد رمي العقبة، مع مراعاة ترتيب الهدي عند لزومه."
+        ],
+        [
+          "Comment se raser ou raccourcir les cheveux ?",
+          "Le rasage est préférable pour l’homme ; s’il raccourcit, il le fait sur toute la tête, pas quelques cheveux seulement. La femme coupe environ une phalange aux extrémités sans se raser. Pour la Omra, après le saï ; pour le Hajj, après Jamrat al-Aqaba en respectant l’ordre du hady si dû."
+        ],
+        [
+          "How do I shave or trim?",
+          "Shaving is preferable for men; trimming must cover the whole head, not just a few hairs. Women trim roughly a fingertip-length from hair ends and do not shave for the rite. For Umrah, do this after Sa’i; for Hajj, after Jamrat al-Aqabah with due regard to hady ordering."
+        ]
+      ],
+      [
+        "التحلل والهدي والفدية",
+        [
+          "khalil",
+          "dakhiraJam",
+          "ifadafemale"
+        ],
+        [
+          "متى يحلّ لي ما كان ممنوعًا؟",
+          "بعد رمي العقبة الصحيح في الحج يحل اللباس والحلق، وتبقى أحكام النساء (الجماع والمقدمات وعقد النكاح) والصيد، ويكره الطيب. لا تستأنف المعاشرة قبل الإفاضة والحلق واستكمال السعي إن بقي عليك. في العمرة لا تتحلل قبل الطواف والسعي والحلق أو التقصير."
+        ],
+        [
+          "Quand les interdits prennent-ils fin ?",
+          "Après la lapidation valide d’al-Aqaba, vêtements ordinaires et coupe deviennent permis ; rapports, gestes de désir, mariage et chasse restent interdits et le parfum est déconseillé. Attendez l’Ifada, la coupe et le saï s’il reste dû avant la reprise des relations. En Omra, ne sortez pas de l’ihram avant tawaf, saï et coupe."
+        ],
+        [
+          "When do prohibitions end?",
+          "After valid Aqabah stoning, ordinary clothing and hair cutting are permitted; intercourse, lustful acts, marriage and hunting remain prohibited and fragrance disliked. Wait for Ifadah, hair cutting and any outstanding Sa’i before resuming relations. In Umrah, do not leave ihram before tawaf, Sa’i and cutting hair."
+        ]
+      ]
+    ],
+    "ifada": [
+      [
+        "الطواف والسعي",
+        [
+          "ifadafemale",
+          "tawaf",
+          "risala"
+        ],
+        [
+          "لماذا لا يجوز ترك طواف الإفاضة؟",
+          "هو طواف ركن لا يعوضه هدي ولا طواف الوداع. تطوف طوافًا صحيحًا وتؤدي السعي إن بقي عليك. الحائض والنفساء تنتظران الطهر والغسل لأداء الإفاضة، ويجب إبلاغ البعثة مبكرًا إذا اقتربت العودة؛ لا يصدر التطبيق ترخيصًا فرديًا في هذه الحالة."
+        ],
+        [
+          "Pourquoi l’Ifada est-il indispensable ?",
+          "C’est un pilier qui ne peut être remplacé par le hady ni le tawaf d’adieu. Effectuez un tawaf valide puis le saï s’il reste à faire. En cas de règles ou de lochies, attendez la pureté et le bain ; si le retour approche, prévenez la mission tôt. Le guide numérique ne délivre pas de dispense individuelle."
+        ],
+        [
+          "Why is Ifadah indispensable?",
+          "It is a pillar that cannot be replaced by hady or farewell tawaf. Perform valid tawaf and Sa’i if outstanding. Women menstruating or with postpartum bleeding wait for purity and ghusl; notify the mission early if departure approaches. The digital guide does not issue personal dispensations."
+        ]
+      ],
+      [
+        "الطواف والسعي",
+        [
+          "risala",
+          "tawaf"
+        ],
+        [
+          "كيف أصحّح طوافي؟",
+          "توضّأ وراعِ طهارة الثوب والبدن وستر العورة. ابدأ من محاذاة الحجر الأسود واترك الكعبة عن يسارك وطف خارج الحِجر والشاذروان. أكمل 7 دورات. لا يلزم لمس الحجر، ولا تتخذ مزاحمة الناس وسيلة لذلك. لا تدخل الحِجر في مسار الطواف."
+        ],
+        [
+          "Comment accomplir correctement le tawaf ?",
+          "Faites les ablutions, veillez à la pureté du corps et des vêtements et couvrez les parties requises. Commencez à hauteur de la Pierre noire, Kaaba à gauche, en restant à l’extérieur du Hijr et du soubassement. Faites 7 tours. Nul besoin de toucher la pierre ni de bousculer les autres."
+        ],
+        [
+          "How do I perform tawaf correctly?",
+          "Perform ablution, ensure bodily and clothing purity, and cover the required parts. Start aligned with the Black Stone, Kaaba on your left, outside the Hijr and building base. Complete 7 circuits. Touching the stone is not required; never push others."
+        ]
+      ],
+      [
+        "الطواف والسعي",
+        [
+          "risala",
+          "tawaf",
+          "officialhaj"
+        ],
+        [
+          "ماذا أقول وماذا أفعل بعد الطواف؟",
+          "اذكر الله وادع بما تحفظه وتفهمه؛ لا دعاء مخصوص واجب لكل شوط. صلّ ركعتي الطواف في موضع آمن من المسجد، والأفضل عند المقام إن أمكن دون مزاحمة. إذا انقطع وضوؤك أو توقفت بسبب الصلاة المكتوبة فارجع إلى ركن الأسئلة أو استفسر من المرشد عن طريقة الاستكمال."
+        ],
+        [
+          "Que dire et que faire ensuite ?",
+          "Invoquez Allah avec les paroles que vous connaissez et comprenez ; aucune formule distincte n’est obligatoire à chaque tour. Accomplissez les 2 unités de prière dans un endroit sûr, de préférence près du Maqam si possible sans foule. Si les ablutions sont rompues ou que la prière obligatoire interrompt le tawaf, consultez les questions ou le guide pour reprendre correctement."
+        ],
+        [
+          "What do I say and do afterward?",
+          "Remember Allah and supplicate in words you know and understand; no distinct obligatory prayer exists for each circuit. Perform the 2 tawaf prayer units somewhere safe, preferably by the Maqam if possible without crowding. If ablution breaks or congregational prayer interrupts tawaf, consult the questions section or guide for correct resumption."
+        ]
+      ]
+    ],
+    "days": [
+      [
+        "عرفة ومزدلفة ومنى",
+        [
+          "dakhiraMina",
+          "risala",
+          "khalil"
+        ],
+        [
+          "كيف أرمي في أيام التشريق؟",
+          "الأيام 11 و12 و13: وقت الرمي المعتاد بعد الزوال. ابدأ بالصغرى ثم الوسطى ثم العقبة؛ 7 حصيات منفردة لكل واحدة. يُستحب الدعاء بعد الأولى والثانية. يجوز التعجل يوم 12 لمن توفرت شروطه بشرط الخروج قبل الغروب على التفصيل المالكي. أوقات التفويج والأعذار يضبطها المرشد."
+        ],
+        [
+          "Comment lapider pendant les jours de Tachriq ?",
+          "Les jours 11, 12 et 13, l’heure habituelle commence après le zénith. Commencez par la petite jamra, puis la moyenne, puis al-Aqaba ; 7 cailloux séparés à chacune. Invoquez après les deux premières. Un départ anticipé le 12 avant le coucher du soleil est possible sous conditions malékites. Suivez le guide pour les créneaux et exceptions."
+        ],
+        [
+          "How do I stone during Tashriq?",
+          "On days 11, 12 and 13, the usual time begins after midday. Start with the small jamrah, then the middle, then Aqabah; throw 7 separate pebbles at each. Supplicate after the first two. Early departure on day 12 before sunset is possible subject to Maliki conditions. Follow the guide for assigned slots and exceptions."
+        ]
+      ]
+    ],
+    "wada": [
+      [
+        "الختام والآداب",
+        [
+          "risala",
+          "khalil",
+          "ifadafemale"
+        ],
+        [
+          "ما الفرق بين الوداع والإفاضة؟",
+          "الوداع مندوب في المذهب عند الخروج من مكة بعد الفراغ من النسك، وهو غير الإفاضة. الحائض إذا أدت الإفاضة الصحيحة لا تنتظر لأجل الوداع، ولا هدي عليها لمجرد تركه. أما من لم تؤد الإفاضة فلا يعد الوداع بديلًا عنها."
+        ],
+        [
+          "Quelle différence entre l’adieu et l’Ifada ?",
+          "Le tawaf d’adieu est recommandé dans le rite malékite au départ de La Mecque après les rites. Il est distinct de l’Ifada. Une femme ayant ses règles après une Ifada valide n’a pas à attendre pour l’adieu ni à offrir un hady pour l’avoir omis. L’adieu ne remplace jamais l’Ifada."
+        ],
+        [
+          "How does farewell tawaf differ from Ifadah?",
+          "Farewell tawaf is recommended in the Maliki school when leaving Makkah after completing the rites. It differs from Ifadah. A menstruating woman who completed valid Ifadah need not wait for farewell tawaf or offer hady simply for omitting it. Farewell never replaces Ifadah."
+        ]
+      ],
+      [
+        "الطواف والسعي",
+        [
+          "risala",
+          "tawaf"
+        ],
+        [
+          "كيف أصحّح طوافي؟",
+          "توضّأ وراعِ طهارة الثوب والبدن وستر العورة. ابدأ من محاذاة الحجر الأسود واترك الكعبة عن يسارك وطف خارج الحِجر والشاذروان. أكمل 7 دورات. لا يلزم لمس الحجر، ولا تتخذ مزاحمة الناس وسيلة لذلك. لا تدخل الحِجر في مسار الطواف."
+        ],
+        [
+          "Comment accomplir correctement le tawaf ?",
+          "Faites les ablutions, veillez à la pureté du corps et des vêtements et couvrez les parties requises. Commencez à hauteur de la Pierre noire, Kaaba à gauche, en restant à l’extérieur du Hijr et du soubassement. Faites 7 tours. Nul besoin de toucher la pierre ni de bousculer les autres."
+        ],
+        [
+          "How do I perform tawaf correctly?",
+          "Perform ablution, ensure bodily and clothing purity, and cover the required parts. Start aligned with the Black Stone, Kaaba on your left, outside the Hijr and building base. Complete 7 circuits. Touching the stone is not required; never push others."
+        ]
+      ],
+      [
+        "الطواف والسعي",
+        [
+          "risala",
+          "tawaf",
+          "officialhaj"
+        ],
+        [
+          "ماذا أقول وماذا أفعل بعد الطواف؟",
+          "اذكر الله وادع بما تحفظه وتفهمه؛ لا دعاء مخصوص واجب لكل شوط. صلّ ركعتي الطواف في موضع آمن من المسجد، والأفضل عند المقام إن أمكن دون مزاحمة. إذا انقطع وضوؤك أو توقفت بسبب الصلاة المكتوبة فارجع إلى ركن الأسئلة أو استفسر من المرشد عن طريقة الاستكمال."
+        ],
+        [
+          "Que dire et que faire ensuite ?",
+          "Invoquez Allah avec les paroles que vous connaissez et comprenez ; aucune formule distincte n’est obligatoire à chaque tour. Accomplissez les 2 unités de prière dans un endroit sûr, de préférence près du Maqam si possible sans foule. Si les ablutions sont rompues ou que la prière obligatoire interrompt le tawaf, consultez les questions ou le guide pour reprendre correctement."
+        ],
+        [
+          "What do I say and do afterward?",
+          "Remember Allah and supplicate in words you know and understand; no distinct obligatory prayer exists for each circuit. Perform the 2 tawaf prayer units somewhere safe, preferably by the Maqam if possible without crowding. If ablution breaks or congregational prayer interrupts tawaf, consult the questions section or guide for correct resumption."
+        ]
+      ]
+    ]
+  },
+  "practicalUI": {
+    "ar": "تفاصيل عملية وأحكام مهمة",
+    "fr": "Conseils pratiques et règles importantes",
+    "en": "Practical guidance and key rulings"
   }
 };
