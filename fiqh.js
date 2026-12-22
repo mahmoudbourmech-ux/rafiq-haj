@@ -996,7 +996,7 @@ window.RAFIQ_FIQH = {
       ]
     },
     "womencloth": {
-      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
+      "url": "",
       "ar": [
         "مختصر خليل — خليل بن إسحاق",
         "فصل محظورات الإحرام: لباس المرأة"
@@ -1008,25 +1008,27 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mukhtasar Khalil — Khalil ibn Ishaq",
         "Ihram prohibitions: women's clothing"
-      ]
+      ],
+      "kind": "book"
     },
     "saiwomen": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/561",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد الرابع: السعي"
+        "كتاب الحج: المقصد الرابع: السعي • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Le saï"
+        "Livre du Hajj : Le saï • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Sa’i"
-      ]
+        "Book of Hajj: Sa’i • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "qiranwomen": {
-      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
+      "url": "",
       "ar": [
         "مختصر خليل — خليل بن إسحاق",
         "كتاب الحج: إرداف الحج على العمرة لخوف الفوات أو الحيض"
@@ -1038,25 +1040,27 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mukhtasar Khalil — Khalil ibn Ishaq",
         "Joining Hajj to Umrah in case of risk of missing Arafat or menstruation"
-      ]
+      ],
+      "kind": "book"
     },
     "ifadafemale": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/566",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد التاسع: طواف الإفاضة"
+        "كتاب الحج: المقصد التاسع: طواف الإفاضة • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Tawaf al-Ifada"
+        "Livre du Hajj : Tawaf al-Ifada • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Tawaf al-Ifadah"
-      ]
+        "Book of Hajj: Tawaf al-Ifadah • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "purity": {
-      "url": "https://babelmadina.com/livre/s_fmawahib/141",
+      "url": "",
       "ar": [
         "مواهب الجليل — الحطاب",
         "فصل في بيان حكم الحيض والنفاس: الطهر"
@@ -1068,10 +1072,11 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mawahib al-Jalil — Al-Hattab",
         "Menstruation, postpartum bleeding and purity"
-      ]
+      ],
+      "kind": "book"
     },
     "habit": {
-      "url": "https://babelmadina.com/livre/s_fmawahib/140",
+      "url": "",
       "ar": [
         "مواهب الجليل — الحطاب",
         "فصل في بيان حكم الحيض والنفاس: المدة والاستظهار"
@@ -1083,10 +1088,11 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mawahib al-Jalil — Al-Hattab",
         "Menstrual duration and extension"
-      ]
+      ],
+      "kind": "book"
     },
     "intermittent": {
-      "url": "https://babelmadina.com/livre/s_fmawahib/141",
+      "url": "",
       "ar": [
         "مواهب الجليل — الحطاب",
         "فصل في بيان حكم الحيض والنفاس: التلفيق"
@@ -1098,10 +1104,11 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mawahib al-Jalil — Al-Hattab",
         "Intermittent bleeding"
-      ]
+      ],
+      "kind": "book"
     },
     "nifas": {
-      "url": "https://babelmadina.com/livre/s_fmawahib/142",
+      "url": "",
       "ar": [
         "مواهب الجليل — الحطاب",
         "فصل في بيان حكم الحيض والنفاس"
@@ -1113,10 +1120,11 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mawahib al-Jalil — Al-Hattab",
         "Menstruation and postpartum bleeding"
-      ]
+      ],
+      "kind": "book"
     },
     "quranwomen": {
-      "url": "https://shamela.org/pdf/e72c1689925a8bca88ac1fb6957ad3c5",
+      "url": "",
       "ar": [
         "منح الجليل شرح مختصر خليل — محمد عليش",
         "كتاب الطهارة: الحيض وأحكام قراءة القرآن ومس المصحف"
@@ -1128,25 +1136,27 @@ window.RAFIQ_FIQH = {
       "en": [
         "Minah al-Jalil — Muhammad Ulayish",
         "Purification: menstruation, recitation and handling the Mus’haf"
-      ]
+      ],
+      "kind": "book"
     },
     "miqat": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/558",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد الأول: الإحرام والمواقيت"
+        "كتاب الحج: المقصد الأول: الإحرام والمواقيت • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Ihram et miqat"
+        "Livre du Hajj : Ihram et miqat • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Ihram and miqat"
-      ]
+        "Book of Hajj: Ihram and miqat • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "mencloth": {
-      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
+      "url": "",
       "ar": [
         "مختصر خليل — خليل بن إسحاق",
         "فصل محظورات الإحرام: لباس الرجل"
@@ -1158,10 +1168,11 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mukhtasar Khalil — Khalil ibn Ishaq",
         "Ihram prohibitions: men's clothing"
-      ]
+      ],
+      "kind": "book"
     },
     "prohibitions": {
-      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
+      "url": "",
       "ar": [
         "مختصر خليل — خليل بن إسحاق",
         "فصل في محظورات الإحرام"
@@ -1173,10 +1184,11 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mukhtasar Khalil — Khalil ibn Ishaq",
         "Chapter on ihram prohibitions"
-      ]
+      ],
+      "kind": "book"
     },
     "fidya": {
-      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
+      "url": "",
       "ar": [
         "مختصر خليل — خليل بن إسحاق",
         "كتاب الحج: الفدية في محظورات الإحرام"
@@ -1188,25 +1200,27 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mukhtasar Khalil — Khalil ibn Ishaq",
         "Fidyah for ihram prohibitions"
-      ]
+      ],
+      "kind": "book"
     },
     "risala": {
-      "url": "https://babelmadina.com/livre/s_frisala/29",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/1008404",
       "ar": [
         "الرسالة — ابن أبي زيد القيرواني",
-        "باب في الحج والعمرة"
+        "باب في الحج والعمرة • بطاقة طبعة تونس، تحقيق محمد الرايس، 2012"
       ],
       "fr": [
         "Al-Risala — Ibn Abi Zayd al-Qayrawani",
-        "Chapitre du Hajj et de la Omra"
+        "Chapitre du Hajj et de la Omra • Notice de l’édition tunisienne (2012)"
       ],
       "en": [
         "Al-Risala — Ibn Abi Zayd al-Qayrawani",
-        "Chapter on Hajj and Umrah"
-      ]
+        "Chapter on Hajj and Umrah • Tunisian edition catalogue (2012)"
+      ],
+      "kind": "book"
     },
     "mudawana": {
-      "url": "https://babelmadina.com/livre/s_fmudawwana",
+      "url": "",
       "ar": [
         "المدوّنة الكبرى — الإمام سحنون",
         "كتابا الحج الأول والثاني؛ رواية ابن القاسم"
@@ -1218,13 +1232,14 @@ window.RAFIQ_FIQH = {
       "en": [
         "Al-Mudawwana al-Kubra — Sahnun",
         "Books of Hajj I and II"
-      ]
+      ],
+      "kind": "book"
     },
     "mudawanaHajj2": {
-      "url": "https://babelmadina.com/livre/s_fmudawwana/372",
+      "url": "",
       "ar": [
         "المدوّنة الكبرى — الإمام سحنون",
-        "كتاب الحج الثاني، ج1 ص458 وما بعدها: الجماع والطيب واللباس"
+        "كتاب الحج الثاني، الجماع والطيب واللباس"
       ],
       "fr": [
         "Al-Mudawwana — Sahnoun",
@@ -1233,10 +1248,11 @@ window.RAFIQ_FIQH = {
       "en": [
         "Al-Mudawwana — Sahnun",
         "Hajj II, vol. 1, p. 458 ff.: intercourse, perfume, clothing"
-      ]
+      ],
+      "kind": "book"
     },
     "khalil": {
-      "url": "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%AE%D9%84%D9%8A%D9%84",
+      "url": "",
       "ar": [
         "مختصر خليل — خليل بن إسحاق",
         "كتاب الحج؛ وفصل محظورات الإحرام"
@@ -1248,160 +1264,171 @@ window.RAFIQ_FIQH = {
       "en": [
         "Mukhtasar Khalil — Khalil ibn Ishaq",
         "Book of Hajj; chapter on ihram prohibitions"
-      ]
+      ],
+      "kind": "book"
     },
     "aliish": {
-      "url": "https://shamela.org/pdf/e72c1689925a8bca88ac1fb6957ad3c5",
+      "url": "",
       "ar": [
         "منح الجليل شرح مختصر خليل — محمد عليش",
-        "كتاب الحج والطهارة (نسخة رقمية كاملة)"
+        "كتاب الحج، محظورات الإحرام والفدية؛ وكتاب الطهارة: الحيض والنفاس"
       ],
       "fr": [
         "Minah al-Jalil — Muhammad Ulaych",
-        "Livres du Hajj et de la purification (texte intégral)"
+        "Livre du Hajj : interdits et fidya ; purification : règles et lochies"
       ],
       "en": [
         "Minah al-Jalil — Muhammad Ulayish",
-        "Hajj and purification (complete digital copy)"
-      ]
+        "Hajj: prohibitions and fidyah; purification: menstruation and postpartum bleeding"
+      ],
+      "kind": "book"
     },
     "dardir": {
-      "url": "https://ablibrary.net/book_content/b/5553/28?lang=ar",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5403355",
       "ar": [
         "الشرح الكبير — أحمد الدردير",
-        "كتاب الحج، ص28: أنواع النسك والقران"
+        "كتاب الحج، أنواع النسك؛ الشرح الكبير وحاشية الدسوقي (بطاقة الكتاب)"
       ],
       "fr": [
         "Al-Sharh al-Kabir — Ahmad al-Dardir",
-        "Hajj, p. 28 : types de rite et qiran"
+        "Livre du Hajj : types de rites, avec la glose d’Al-Dusuqi"
       ],
       "en": [
         "Al-Sharh al-Kabir — Ahmad al-Dardir",
-        "Hajj, p. 28: types of rite and qiran"
-      ]
+        "Book of Hajj: types of rites, with Al-Dusuqi’s gloss"
+      ],
+      "kind": "book"
     },
     "hattab": {
-      "url": "https://babelmadina.com/livre/s_fmawahib",
+      "url": "",
       "ar": [
         "مواهب الجليل في شرح مختصر خليل — الحطاب",
-        "كتاب الحج والطهارة (النص الكامل)"
+        "كتاب الحج، وفصل حكم الحيض والنفاس؛ دار الفكر، الطبعة الثالثة، 1992"
       ],
       "fr": [
         "Mawahib al-Jalil — Al-Hattab",
-        "Hajj et purification (texte intégral)"
+        "Hajj, menstruation et lochies ; Dar al-Fikr, 3e éd., 1992"
       ],
       "en": [
         "Mawahib al-Jalil — Al-Hattab",
-        "Hajj and purification (complete text)"
-      ]
+        "Hajj, menstruation and postpartum bleeding; Dar al-Fikr, 3rd ed., 1992"
+      ],
+      "kind": "book"
     },
     "dakhiraIhram": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/558",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد الأول: الإحرام"
+        "كتاب الحج: المقصد الأول: الإحرام • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : L’ihram"
+        "Livre du Hajj : L’ihram • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Ihram"
-      ]
+        "Book of Hajj: Ihram • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "tawaf": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/560",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد الثالث: الطواف"
+        "كتاب الحج: المقصد الثالث: الطواف • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Le tawaf"
+        "Livre du Hajj : Le tawaf • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Tawaf"
-      ]
+        "Book of Hajj: Tawaf • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "arafat": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/562",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد الخامس: الوقوف بعرفة"
+        "كتاب الحج: المقصد الخامس: الوقوف بعرفة • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : La station à Arafat"
+        "Livre du Hajj : La station à Arafat • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Standing at Arafat"
-      ]
+        "Book of Hajj: Standing at Arafat • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "dakhiraMuz": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/563",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد السادس: الدفع إلى مزدلفة"
+        "كتاب الحج: المقصد السادس: الدفع إلى مزدلفة • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Vers Muzdalifa"
+        "Livre du Hajj : Vers Muzdalifa • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Proceeding to Muzdalifah"
-      ]
+        "Book of Hajj: Proceeding to Muzdalifah • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "dakhiraJam": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/564",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد السابع: جمرة العقبة"
+        "كتاب الحج: المقصد السابع: جمرة العقبة • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Jamrat al-Aqaba"
+        "Livre du Hajj : Jamrat al-Aqaba • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Jamrat al-Aqabah"
-      ]
+        "Book of Hajj: Jamrat al-Aqabah • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "dakhiraHair": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/565",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد الثامن: الحلاق والذبائح وترتيبهما مع الرمي، ج3 ص266 وما بعدها"
+        "كتاب الحج: المقصد الثامن: الحلاق والذبائح وترتيبهما مع الرمي، ج3 ص266 وما بعدها • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Rasage, sacrifice et ordre, vol. 3, p. 266 et suiv."
+        "Livre du Hajj : Rasage, sacrifice et ordre, vol. 3, p. 266 et suiv. • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Haircut, sacrifice and order, vol. 3, p. 266 ff."
-      ]
+        "Book of Hajj: Haircut, sacrifice and order, vol. 3, p. 266 ff. • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "dakhiraMina": {
-      "url": "https://babelmadina.com/livre/s_fdhakhira/567",
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/5622756",
       "ar": [
         "الذخيرة — شهاب الدين القرافي",
-        "كتاب الحج: المقصد العاشر: رمي منى"
+        "كتاب الحج: المقصد العاشر: رمي منى • الذخيرة، دار الغرب الإسلامي، 1994"
       ],
       "fr": [
         "Al-Dhakhira — Al-Qarafi",
-        "Livre du Hajj : Lapidation à Mina"
+        "Livre du Hajj : Lapidation à Mina • Dar al-Gharb al-Islami, 1994"
       ],
       "en": [
         "Al-Dhakhira — Al-Qarafi",
-        "Book of Hajj: Stoning at Mina"
-      ]
+        "Book of Hajj: Stoning at Mina • Dar al-Gharb al-Islami, 1994"
+      ],
+      "kind": "book"
     },
     "ashur": {
-      "url": "https://tafsir.app/ibn-aashoor/2/196",
+      "url": "",
       "ar": [
         "التحرير والتنوير — محمد الطاهر بن عاشور",
         "تفسير سورة البقرة، الآية 196: إتمام النسك والهدي والفدية"
@@ -1413,6 +1440,23 @@ window.RAFIQ_FIQH = {
       "en": [
         "Al-Tahrir wa al-Tanwir — Muhammad al-Tahir Ibn Ashur",
         "Al-Baqarah, verse 196: completing the rite, hady and fidyah"
+      ],
+      "kind": "book"
+    },
+    "miyar": {
+      "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/6166165",
+      "kind": "book",
+      "ar": [
+        "المعيار المعرب والجامع المغرب — الونشريسي",
+        "نوازل الحج؛ إشراف محمد حجي. مرجع للتوسع ومراجعة النوازل، وليس مستندًا لفتوى فردية في التطبيق."
+      ],
+      "fr": [
+        "Al-Mi‘yâr al-Mu‘rib — Al-Wansharisi",
+        "Questions de Hajj ; édition dirigée par Muhammad Hajji. Pour les recherches et cas particuliers."
+      ],
+      "en": [
+        "Al-Mi‘yar al-Mu‘rib — Al-Wansharisi",
+        "Hajj cases; edition supervised by Muhammad Hajji. For further scholarly study of individual cases."
       ]
     }
   },

@@ -23,7 +23,7 @@
   document.querySelector('.nav').setAttribute('aria-label',ui.nav);
   document.querySelectorAll('.nav button').forEach((b,i)=>{let icon=b.querySelector('span');if(i===3)icon.textContent=ui.question;b.replaceChildren(icon,document.createTextNode(ui.labels[i]));});
   const script=document.createElement('script');
-  script.src=(lang==='ar'?'app.js':'app-'+lang+'.js')+'?v=maliki-20261222';
+  script.src=(lang==='ar'?'app.js':'app-'+lang+'.js')+'?v=pedagogy-20261222';
   script.onerror=()=>{document.querySelector('#app').textContent=lang==='ar'?'تعذّر تحميل التطبيق. يرجى تحديث الصفحة.':lang==='fr'?'Impossible de charger le guide. Actualisez la page.':'The guide could not load. Please refresh the page.'};
   document.body.appendChild(script);
 })();
